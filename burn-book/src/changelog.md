@@ -459,7 +459,7 @@ Reports also include the measured cost of a kernel launch.
 - Fix `memory_cleanup` on fusion keeping the memory of tensors dropped while their stream still
   had work queued: fusion now drains every stream, those of other threads included, before the
   backend cleans up.
-  ([#6745](https://github.com/tracel-ai/burn/pull/6745))
+  ([#6750](https://github.com/tracel-ai/burn/pull/6750))
   [@Charles23R](https://github.com/Charles23R)
 
 #### Graph capture
